@@ -1,16 +1,16 @@
-# 🌐 Tejas Shinde | Developer Portfolio
+# 🌐 Tejas Shinde | Developer Portfolio:-
 
 Welcome to my personal portfolio website! This portfolio showcases my projects, technical skills, certifications, coding profiles, and contact information. It serves as a central place for recruiters and collaborators to explore my work and connect with me.
 
 ---
 
-## 🚀 Live Portfolio
+## 🚀 Live Portfolio:-
 
-🌍 **Website:** *(Add your GitHub Pages/Vercel/Netlify link here after deployment)*
+🌍 **Website:https://portfolio-chi-nine-ln45owtfi7.vercel.app/
 
 ---
 
-## 👨‍💻 About Me
+## 👨‍💻 About Me:-
 
 I am **Tejas Shinde**, a B.Tech Computer Science (AI & Data Science) undergraduate passionate about Full Stack Development, Data Analytics, and Machine Learning.
 
@@ -18,7 +18,7 @@ I enjoy building scalable web applications, solving Data Structures & Algorithms
 
 ---
 
-## ✨ Features
+## ✨ Features:-
 
 - 🏠 Interactive Home Section
 - 👨‍🎓 About Me
