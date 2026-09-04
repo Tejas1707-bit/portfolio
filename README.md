@@ -1,4 +1,4 @@
-# 🌐 Tejas Shinde | Developer Portfolio:-
+# 🌐 Tejas Shinde | Developer Portfolio :-
 
 Welcome to my personal portfolio website! This portfolio showcases my projects, technical skills, certifications, coding profiles, and contact information. It serves as a central place for recruiters and collaborators to explore my work and connect with me.
 
@@ -17,7 +17,6 @@ I am **Tejas Shinde**, a B.Tech Computer Science (AI & Data Science) undergradua
 I enjoy building scalable web applications, solving Data Structures & Algorithms problems, and creating data-driven solutions using Python, SQL, and modern web technologies.
 
 ---
-
 ## ✨ Features:-
 
 - 🏠 Interactive Home Section
@@ -33,7 +32,6 @@ I enjoy building scalable web applications, solving Data Structures & Algorithms
 - 📬 Contact Section
 
 ---
-
 ## 🛠️ Tech Stack
 
 ### Frontend
@@ -48,9 +46,7 @@ I enjoy building scalable web applications, solving Data Structures & Algorithms
 
 ### Deployment
 - GitHub Pages / Vercel
-
 ---
-
 ## 📂 Featured Projects
 
 ### 🩺 VacciCare – Kids Vaccination Management System
@@ -67,7 +63,6 @@ https://github.com/Tejas1707-bit/vaccicare
 https://vaccicare-app.vercel.app/
 
 ---
-
 ### 🏠 California House Price Prediction
 
 - Machine Learning Project
@@ -116,21 +111,16 @@ Pimpri Chinchwad University
 ---
 
 ## 📄 Resume
-
 You can download my latest resume directly from the portfolio website.
-
 ---
 
 ## 📧 Contact
-
 **Tejas Shinde**
 
 📩 Email: shindetejas1707@gmail.com
 
 📱 Phone: +91 7823895920
-
 ---
-
 ## ⭐ Support
 
 If you like my portfolio or find it useful, feel free to give this repository a ⭐.
